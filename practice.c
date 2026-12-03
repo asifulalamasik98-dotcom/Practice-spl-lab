@@ -1,7 +1,5 @@
-x = int(input("Enter a value: "))
-y = int(input("Enter another: "))
-if x>y:
-print("Max: ",x)
-else:
-print("Max: ",)
-
+#include<stdio.h>
+int main()
+{
+    printf("My name is Asiful alam Asik");
+}
